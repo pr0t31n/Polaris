@@ -6,13 +6,13 @@ processes on the C2 server.  Real-time dashboard on port 5900.
 No authentication — runs on the C2 server only.
 """
 
-VERSION = Path(__file__).resolve().parent.joinpath("VERSION").read_text().strip()
-
 import json
 import logging
 import os
 import sys
 from pathlib import Path
+
+VERSION = Path(__file__).resolve().parent.joinpath("VERSION").read_text().strip()
 
 import yaml
 from flask import Flask, render_template, jsonify, request
